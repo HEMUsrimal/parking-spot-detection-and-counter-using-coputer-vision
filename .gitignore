@@ -1,0 +1,14 @@
+# Ignore data folder
+data/
+
+# Ignore model file
+model.p
+
+# Python cache
+__pycache__/
+
+# VS Code settings
+.vscode/
+
+# macOS
+.DS_Store

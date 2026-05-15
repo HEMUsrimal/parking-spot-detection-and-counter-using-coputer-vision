@@ -2,8 +2,8 @@ import cv2
 import matplotlib.pyplot as plt
 import numpy as np
 
-from util import get_parking_spots_bboxes, empty_or_not
-
+from util import get_parking_spots_bboxes, empty_or_no
+t               
 
 def calc_diff(im1, im2):
     return np.abs(np.mean(im1) - np.mean(im2))
